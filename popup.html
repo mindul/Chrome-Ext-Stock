@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { margin: 0; padding: 14px; width: 280px; font-family: -apple-system, "Apple SD Gothic Neo", sans-serif; }
+    h1 { font-size: 14px; margin: 0 0 10px; color: #03c75a; }
+    form { display: flex; gap: 6px; }
+    input { flex: 1; padding: 8px 10px; font-size: 14px; border: 1px solid #ccc; border-radius: 6px; outline: none; }
+    input:focus { border-color: #03c75a; }
+    button { padding: 8px 12px; font-size: 14px; border: 0; border-radius: 6px; background: #03c75a; color: #fff; cursor: pointer; }
+    button:hover { background: #02b351; }
+    p { margin: 8px 0 0; font-size: 11px; color: #888; }
+  </style>
+</head>
+<body>
+  <h1>네이버 증권 종목 검색</h1>
+  <form id="form">
+    <input id="query" type="text" placeholder="예: 삼성전자, 애플, TSLA" autofocus autocomplete="off" />
+    <button type="submit">검색</button>
+  </form>
+  <p>Shift+Enter: 현재 탭에서 열기 · 주소창에서 <b>ns</b> + 스페이스</p>
+  <script src="search.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

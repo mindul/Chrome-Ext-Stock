@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "네이버 증권 종목 검색",
+  "version": "1.0.0",
+  "description": "종목명(국내/미국)을 입력하면 네이버 증권 검색 페이지로 이동합니다.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "네이버 증권 종목 검색",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "omnibox": {
+    "keyword": "ns"
+  }
+}
