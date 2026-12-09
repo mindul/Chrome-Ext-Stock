@@ -2,6 +2,10 @@
 
 종목명(국내/미국)이나 티커를 입력하면 [네이버 증권](https://m.stock.naver.com) 검색 페이지로 바로 이동하는 Chrome 확장 프로그램입니다.
 
+<p align="center">
+  <img src="docs/popup.png" alt="팝업 검색창 스크린샷" width="308" />
+</p>
+
 ## 기능
 
 - **팝업 검색**: 툴바의 확장 프로그램 아이콘을 눌러 종목명 입력 후 Enter
